@@ -42,7 +42,7 @@ mvn test "-Dtest=ReservationScenario1Test"
 
 
 ## Task 2
-Our community is growing we have more and more requests. Let's make our `ReservationService` thread safe (**Eventually Consistent** solution is fine).
+Our community is growing we have more and more requests. Let's make our `ReservationService` thread safe (**Eventually Consistent** solution is fine). We must NOT use 'syncronisation' keyword.
 
 The same approach is used. Focus on the code. Use the `com.acme.cinema.ReservationScenario2Test` to verify your solution.
 
